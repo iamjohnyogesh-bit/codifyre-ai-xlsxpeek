@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-xlsxpeek"
+version = "0.1.0"
+description = "Read an .xlsx workbook with the standard library: list sheets, export a sheet to CSV, TSV or JSON."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["xlsx", "excel", "csv", "json", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+xlsxpeek = "xlsxpeek.cli:main"
+
+[tool.setuptools]
+packages = ["xlsxpeek"]
